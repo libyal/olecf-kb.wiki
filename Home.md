@@ -1,6 +1,6 @@
 Project dedicated to various OLE Compound File (OLECF) resources initially intended for forensics analysis.
 
-This project is a continuation of the libolecf application file specific documentation.
+This project is a continuation of the libolecf application specific files documentation.
 
 **Note that this a continuous work in progress**
 

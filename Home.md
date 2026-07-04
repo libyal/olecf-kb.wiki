@@ -1,4 +1,4 @@
-Project dedicated to various OLE Compound File (OLECF) resources initially intended for forensics analysis.
+olecf-kb is a project to build a OLE Compound File (OLECF) Knowledge Base.
 
 This project is a continuation of the libolecf application specific files documentation.
 
@@ -6,9 +6,9 @@ This project is a continuation of the libolecf application specific files docume
 
 ### Project status
 
-[Github Actions](https://github.com/libyal/olecf-kb/actions) | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
---- | --- | --- | ---
-![test_docker](https://github.com/libyal/olecf-kb/workflows/test_docker/badge.svg) | [![Build status](https://ci.appveyor.com/api/projects/status/4959ubih00rx9r8w?svg=true)](https://ci.appveyor.com/project/joachimmetz/olecf-kb) | [![codecov](https://codecov.io/gh/libyal/olecf-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/olecf-kb) | [![PyPI version](https://badge.fury.io/py/olecf.svg)](https://badge.fury.io/py/olecf)
+[Github Actions](https://github.com/libyal/olecf-kb/actions) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
+--- | --- | ---
+![test_docker](https://github.com/libyal/olecf-kb/workflows/test_tox/badge.svg) | [![codecov](https://codecov.io/gh/libyal/olecf-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/olecf-kb) | [![PyPI version](https://badge.fury.io/py/olecf.svg)](https://badge.fury.io/py/olecf)
 
 ### Dependencies
 
